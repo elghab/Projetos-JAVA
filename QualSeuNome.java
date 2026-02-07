@@ -9,8 +9,12 @@ public class QualSeuNome {
 
         System.out.print("Quantos anos você tem? ");
         int idade = scanner.nextInt();
+        
+        int idadeFutura = idade + 5;
 
-        System.out.println("Olá, " + nome + "! Você tem " + idade + " anos.");
+        System.out.println(
+            "Olá, " + nome + "! Daqui a 5 anos você terá " + idadeFutura + " anos."
+        );
 
         scanner.close();
     }
